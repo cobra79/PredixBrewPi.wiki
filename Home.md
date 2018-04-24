@@ -1,3 +1,30 @@
+# Temperature in Home-brewing
+
+The main factor to success in home-brewing is the control over the temperature.
+During the meshing malt and water are heated to various temperature levels, so different enzymes of the malt can work in their optimal temperature range.
+
+E.g. 
+At 60-65°C the β-Amylase turns starch to Maltose.
+At 70-75°C the α-Amylase turns starch to Dextrine.
+While Maltose is a sugar that yeast can convert to alcohol and CO2, the yeast is not able to consume Dextrine. This means that holding a higher temperature for a longer time has a direct impact on taste as the product becomes sweeter.
+
+Another example is the infusion water. Hotter water is able to solve remaining sugars more effective, but at 78°C it will also solve proteins, which can make the beer more cloudy. So the it should be heated to a temperature between 70-78°C.
+
+Cooking the wort is important for different reasons. E.g. getting rid of DMS or turning alpa-acids from the hop to iso-alpha-acids that are making the beer bitter. While during cooking the temperature is around 100° the duration is also very important.
+
+After cooking the wort is cooled down and the real work (of the yeast) begins. Different yeast strains have different requirements regarding the temperature and even in the normal operating range of a yeast the temperature has a huge influence on the taste.
+
+Finally (as most people probably know) also the drinking temperature is important for the optimal taste.
+
+## The project / IoT for home-brewing
+
+While home-brewers normally have different tools to control the temperature, there is normally no solution in place to monitor the temperature and raise alerts if something goes wrong.
+
+img - Fühler
+
+
+
+
 Test of the 5 temperature sensors.
 
 [[img/IMG_20180118_222637_resized_20180118_104458215.jpg]]
