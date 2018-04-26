@@ -21,7 +21,7 @@ Finally (as most people probably know) also the drinking temperature is importan
 While home-brewers normally have different tools to control the temperature, there is normally no solution in place to monitor the temperature and raise alerts if something goes wrong.
 
 [[img/TempControl.jpg]]
-
+*Analog temperature control for water kettle, IncBird to control the fermentation and keezer, Powercontrol for cooking, digital mesh control*
 
 
 
