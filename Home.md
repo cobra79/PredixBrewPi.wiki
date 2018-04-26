@@ -51,3 +51,5 @@ Of cause also the temperature of the drinkable beer in the keezer is monitored.
 Heard of the monitoring system is installed in an industrial casing and XLR plugs have been used to connect the sensors to the system.
 [[img/PredixBrewPi.jpg]]
 
+The time series data could also be displayed in Predix Studio
+[[img/PredixStudio.jpg]]
