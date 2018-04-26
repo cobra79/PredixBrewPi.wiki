@@ -26,4 +26,6 @@ While home-brewers normally have different tools to control the temperature, the
 To measure the actual temperature and save the measurements for the complete brewing process a RaspberryPi 3 and 5 temperature sensors (DS18B20) have been installed.
 
 [[img/IMG_20180118_222637_resized_20180118_104458215.jpg]]
-*Test setup*
+*Test setup with 5 DS18B20 connected via a breadboard to the GPIO form the Raspberry Pi*
+
+The DS18B20 is a 1-wire sensor. All sensors could be connected to 3.3V, GND and only one data pin. 
