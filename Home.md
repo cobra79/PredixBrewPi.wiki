@@ -52,4 +52,4 @@ Heard of the monitoring system is installed in an industrial casing and XLR plug
 [[img/PredixBrewPi.jpg]]
 
 The time series data could also be displayed in Predix Studio
-[[img/PredixStudio.jpg]]
+[[img/PredixStudio.jpeg]]
