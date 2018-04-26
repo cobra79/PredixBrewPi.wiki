@@ -36,17 +36,18 @@ So the complete code for the edge device could be reduced to a few lines of Pyth
 Every DS18B20 has a unique address that is send with each measurement. To distinguish between the sensors (all connected to a single data pin) these addresses have to be added to the PredixPy Manifest.
 
 After the setup was tested successfully the RasperryPi and temperature sensors have been installed in the brewery.
-![my little brewery](MyLittleBrewery.jpg)
+[[img/MyLittleBrewery.jpg]]
 *Meshtun (left), Waterkettle (middel, top), Wortkettle (middle, bottom), Fermentation cask (right)*
 
 To protect the DS18B20 thermowells have been used.
-![Thermowell in waterkettle](WaterkettleSensor.jpg)
+[[img/WaterkettleSensor.jpg]]
+![Thermowell in waterkettle]()
 *Thermowell in the waterkettle*
 
 Of cause also the temperature of the drinkable beer in the keezer is monitored.
-![Keezer](KeezerSensor.jpg)
+[[img/KeezerSensor.jpg]]
 *Keezer - Freezer with an IncBird temperature controll*
 
 Heard of the monitoring system is installed in an industrial casing and XLR plugs have been used to connect the sensors to the system.
-![Predix Brew Pi](PredixBrewPi.jpg)
+
 
