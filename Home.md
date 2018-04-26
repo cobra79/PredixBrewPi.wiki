@@ -29,3 +29,8 @@ To measure the actual temperature and save the measurements for the complete bre
 *Test setup with 5 DS18B20 connected via a breadboard to the GPIO form the Raspberry Pi*
 
 The DS18B20 is a 1-wire sensor. All sensors could be connected to 3.3V, GND and only one data pin. 
+To use a single board computer like the RaspberryPi as edge device the Predix portfolio [Predix Machine](https://www.predix.io/services/service.html?id=1185. With Predix Machine an OSGI container is deployed to the edge device and it can be managed and updated via Edge Manager.
+As this specific use case did not required an edge-device management [PredixPy](https://github.com/PredixDev/predixpy) was used instead of Predix Machine.
+The usage of Python made it very easy to get the values from the temperature sensors and streaming it to a [Predix Time Series micro-service](https://www.predix.io/services/service.html?id=1177) was done by PredixPy.
+So the complete code for the edge device could be reduced to a few lines of Python code and a manifest containing the Predix connection parameters.
+
