@@ -49,5 +49,5 @@ Of cause also the temperature of the drinkable beer in the keezer is monitored.
 *Keezer - Freezer with an IncBird temperature controll*
 
 Heard of the monitoring system is installed in an industrial casing and XLR plugs have been used to connect the sensors to the system.
-
+[[img/PredixBrewPi.jpg]]
 
