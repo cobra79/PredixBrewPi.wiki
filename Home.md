@@ -21,10 +21,9 @@ Finally (as most people probably know) also the drinking temperature is importan
 While home-brewers normally have different tools to control the temperature, there is normally no solution in place to monitor the temperature and raise alerts if something goes wrong.
 
 [[img/TempControl.jpg]]
-*Analog temperature control for water kettle, IncBird to control the fermentation and keezer, Powercontrol for cooking, digital mesh control*
+*From left to right: Analog temperature control for water kettle, IncBird to control the fermentation and keezer, Power-control for cooking, digital mesh control*
 
-
-
-Test of the 5 temperature sensors.
+To measure the actual temperature and save the measurements for the complete brewing process a RaspberryPi 3 and 5 temperature sensors (DS18B20) have been installed.
 
 [[img/IMG_20180118_222637_resized_20180118_104458215.jpg]]
+*Test setup*
