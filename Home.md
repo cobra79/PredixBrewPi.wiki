@@ -41,7 +41,6 @@ After the setup was tested successfully the RasperryPi and temperature sensors h
 
 To protect the DS18B20 thermowells have been used.
 [[img/WaterkettleSensor.jpg]]
-![Thermowell in waterkettle]()
 *Thermowell in the waterkettle*
 
 Of cause also the temperature of the drinkable beer in the keezer is monitored.
