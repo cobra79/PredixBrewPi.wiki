@@ -1,7 +1,7 @@
 # Temperature in Home-brewing
 
 The main factor to success in home-brewing is the control over the temperature.
-During the meshing malt and water are heated to various temperature levels, so different enzymes of the malt can work in their optimal temperature range.
+During the meshing process malt and water are heated to various temperature levels, so different enzymes of the malt can work in their optimal temperature range.
 
 E.g. 
 At 60-65°C the β-Amylase turns starch to Maltose.
