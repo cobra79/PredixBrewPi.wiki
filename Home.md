@@ -51,5 +51,18 @@ Of cause also the temperature of the drinkable beer in the keezer is monitored.
 Heard of the monitoring system is installed in an industrial casing and XLR plugs have been used to connect the sensors to the system.
 [[img/PredixBrewPi.jpg]]
 
+# Frontend
+
+While the scope of this project (PredixBrewPi) is to capture sensor data and push it to the Predix Cloud, there is another project (PredixBrewApp) to display the timeseries data.
+PredixBrew app is a Single Page Application, that uses Polymer for the frontend and an Node.js/Express server in the backend (everything included in the Predix WebApp Starter).
+
+The app can show the charts during a brewing process or display the current values and warnings if a tag is not in the expected range.
+
+[[img/verlauf.png]]
+*Combined graph of all temperature sensors during the brewing process*
+
+[[img/warnings.png]]
+*Most temperatures are not in the expected range as the brewing process has not started*
+
 The time series data could also be displayed in Predix Studio
 [[img/PredixStudio.jpeg]]
