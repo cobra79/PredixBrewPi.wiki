@@ -54,7 +54,7 @@ Heard of the monitoring system is installed in an industrial casing and XLR plug
 # Frontend
 
 While the scope of this project (PredixBrewPi) is to capture sensor data and push it to the Predix Cloud, there is another project (PredixBrewApp) to display the timeseries data.
-PredixBrew app is a Single Page Application, that uses Polymer for the frontend and an Node.js/Express server in the backend (everything included in the Predix WebApp Starter).
+PredixBrew app is a Single Page Application (SPA), that uses Polymer for the frontend and an Node.js/Express server in the backend (everything included in the Predix WebApp Starter).
 
 The app can show the charts during a brewing process or display the current values and warnings if a tag is not in the expected range.
 
@@ -64,5 +64,8 @@ The app can show the charts during a brewing process or display the current valu
 [[img/warnings.png]]
 *Most temperatures are not in the expected range as the brewing process has not started*
 
-The time series data could also be displayed in Predix Studio
+As alternative to development of a SPA it is also possible to use a low-code approach to display the data from a Predix Timeseries. The graph below was created with Predix Studio that can connect to the same Predix Timeseries service.
+
+
 [[img/PredixStudio.jpeg]]
+*Screenshot from a Predix Studio app - with additional timeline events*
