@@ -39,11 +39,11 @@ Every DS18B20 has a unique address that is send with each measurement. To distin
 
 After the setup was tested successfully the RasperryPi and temperature sensors have been installed in the brewery.
 [[img/MyLittleBrewery.jpg]]
-*Mashtun (left), Waterkettle (middle, top), Wortkettle (middle, bottom), Fermentation cask (right)*
+*Mash tun (left), Water kettle (middle, top), Wort kettle (middle, bottom), Fermentation cask (right)*
 
 To protect the DS18B20 thermowells have been used.
 [[img/WaterkettleSensor.jpg]]
-*Thermowell in the waterkettle*
+*Thermowell in the water kettle*
 
 Of cause also the temperature of the drinkable beer in the keezer is monitored.
 [[img/KeezerSensor.jpg]]
