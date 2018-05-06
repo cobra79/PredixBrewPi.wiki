@@ -1,7 +1,7 @@
 # Temperature in Home-brewing
 
 The main factor to success in home-brewing is the control over the temperature.
-During the meshing process malt and water are heated to various temperature levels, so different enzymes can work in their optimal temperature range.
+During the mashing process malt and water are heated to various temperature levels, so different enzymes can work in their optimal temperature range.
 
 E.g. 
 
@@ -23,7 +23,7 @@ Finally (as most people probably know) also the drinking temperature is an impor
 While home-brewers have different tools to control the temperature, there is normally no solution in place to monitor the temperature and raise alerts if something goes wrong.
 
 [[img/TempControl.jpg]]
-*From left to right: Analog temperature control for water kettle, IncBird to control the fermentation and keezer, Power-control for cooking, digital mesh control*
+*From left to right: Analog temperature control for water kettle, IncBird to control the fermentation and keezer, Power-control for cooking, digital mash control*
 
 To measure the actual temperature and save the measurements of the complete brewing process a RaspberryPi 3 and 5 temperature sensors (DS18B20) have been installed.
 
@@ -39,7 +39,7 @@ Every DS18B20 has a unique address that is send with each measurement. To distin
 
 After the setup was tested successfully the RasperryPi and temperature sensors have been installed in the brewery.
 [[img/MyLittleBrewery.jpg]]
-*Meshtun (left), Waterkettle (middle, top), Wortkettle (middle, bottom), Fermentation cask (right)*
+*Mashtun (left), Waterkettle (middle, top), Wortkettle (middle, bottom), Fermentation cask (right)*
 
 To protect the DS18B20 thermowells have been used.
 [[img/WaterkettleSensor.jpg]]
