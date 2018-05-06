@@ -3,10 +3,9 @@
 The main factor to success in home-brewing is the control over the temperature.
 During the mashing process malt and water are heated to various temperature levels, so different enzymes can work in their optimal temperature range.
 
-E.g. 
-
-at 60-65°C the β-Amylase turns starch to Maltose.
-at 70-75°C the α-Amylase turns starch to Dextrin.
+E.g.  
+at 60-65°C the β-Amylase turns starch to Maltose.  
+at 70-75°C the α-Amylase turns starch to Dextrin. 
 
 While Maltose is a sugar that yeast can convert to alcohol and CO2, the yeast is not able to consume Dextrin. This means that holding a higher temperature for a longer time has a direct impact on taste as the product becomes sweeter.
 
