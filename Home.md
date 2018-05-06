@@ -36,7 +36,8 @@ The usage of Python made it very easy to get the values from the temperature sen
 So, the complete code for the edge device could be reduced to a few lines of Python code and a manifest containing the Predix connection parameters.
 Every DS18B20 has a unique address that is send with each measurement. To distinguish between the sensors these addresses have to be added to the PredixPy Manifest.
 
-`---
+```
+---
 applications:
 - name: PredixBrewPi
 env:
@@ -55,7 +56,7 @@ env:
 
 services:
 - brew_ts
-`
+```
 
 
 After the setup was tested successfully the RasperryPi and temperature sensors have been installed in the brewery.
