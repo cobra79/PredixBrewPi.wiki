@@ -36,6 +36,28 @@ The usage of Python made it very easy to get the values from the temperature sen
 So, the complete code for the edge device could be reduced to a few lines of Python code and a manifest containing the Predix connection parameters.
 Every DS18B20 has a unique address that is send with each measurement. To distinguish between the sensors these addresses have to be added to the PredixPy Manifest.
 
+`---
+applications:
+- name: PredixBrewPi
+env:
+  PREDIX_APP_CLIENT_ID: app_client
+  PREDIX_APP_CLIENT_SECRET: <Predix UAA client password>
+  PREDIX_DATA_TIMESERIES_INGEST_URI: wss://gateway-predix-data-services.run.aws-usw02-pr.ice.predix.io/v1/stream/messages
+  PREDIX_DATA_TIMESERIES_INGEST_ZONE_ID: <Predix time series zone id>
+  PREDIX_DATA_TIMESERIES_QUERY_URI: https://time-series-store-predix.run.aws-usw02-pr.ice.predix.io
+  PREDIX_DATA_TIMESERIES_QUERY_ZONE_ID: <Predix time series zone id>
+  PREDIX_SECURITY_UAA_URI: https://<Predix UAA zone id>.predix-uaa.run.aws-usw02-pr.ice.predix.io
+  MASH_KETTLE: 0517c1b589ff
+  WORT_KETTLE: 0417c1de63ff
+  WATER_KETTLE: 0517c1fe95ff
+  FERMENTER: 0417c1edbeff
+  KEEZER: 0517c1a4f1ff
+
+services:
+- brew_ts
+`
+
+
 After the setup was tested successfully the RasperryPi and temperature sensors have been installed in the brewery.
 [[img/MyLittleBrewery.jpg]]
 *Mash tun (left), Water kettle (middle, top), Wort kettle (middle, bottom), Fermentation cask (right)*
